@@ -7,7 +7,7 @@ Boucle d'entraînement et d'évaluation avec :
     - Sauvegarde du meilleur modèle (checkpoint)
     - Suivi des métriques (loss, accuracy) par époque
 
-Auteurs : MOPOUA NDAM SUZY CLARA  &  [Prénom NOM Binôme]
+Auteurs : MOPOUA NDAM SUZY CLARA  &  NOSSUPUWO MAZE TASSA OLIVE
 Module  : Deep Learning — ENS Yaoundé — 2025-2026
 Sujet E : Réseaux résiduels (ResNet) et entraînement de réseaux profonds
 """

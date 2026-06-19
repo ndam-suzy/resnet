@@ -3,7 +3,7 @@
 > **Module** : Deep Learning — ENS Yaoundé — Université de Yaoundé I  
 > **Année académique** : 2025-2026  
 > **Encadrant** : Dr. Stéphane C. K. TEKOUABOU  
-> **Étudiants** : MOPOUA NDAM SUZY CLARA & [Prénom NOM Binôme]
+> **Étudiants** : MOPOUA NDAM SUZY CLARA & NOSSUPUWO MAZE TASSA OLIVE
 
 ---
 

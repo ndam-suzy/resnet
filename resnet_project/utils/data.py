@@ -3,7 +3,7 @@ utils/data.py
 =============
 Chargement, prétraitement et augmentation du dataset CIFAR-10.
 
-Auteurs : MOPOUA NDAM SUZY CLARA  &  [Prénom NOM Binôme]
+Auteurs : MOPOUA NDAM SUZY CLARA  &  NOSSUPUWO MAZE TASSA OLIVE
 Module  : Deep Learning — ENS Yaoundé — 2025-2026
 Sujet E : Réseaux résiduels (ResNet) et entraînement de réseaux profonds
 """
