@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# requirements.txt
+# Sujet E — ResNet et entraînement de réseaux profonds
+# ENS Yaoundé — Deep Learning — 2025-2026
+#
+# Installation :
+#   pip install -r requirements.txt
+#
+# Note GPU : installer la version CUDA de PyTorch depuis https://pytorch.org
+#   ex. : pip install torch==2.2.0 torchvision==0.17.0 --index-url https://download.pytorch.org/whl/cu118
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Deep Learning
+torch==2.2.0
+torchvision==0.17.0
+
+# Calcul scientifique
+numpy==1.26.4
+
+# Visualisation
+matplotlib==3.8.3
+seaborn==0.13.2
+
+# Notebooks
+jupyter==1.0.0
+ipykernel==6.29.3
+ipywidgets==8.1.2
+
+# Utilitaires
+tqdm==4.66.2
+Pillow==10.2.0
